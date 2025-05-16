@@ -8,11 +8,11 @@ IMHR 프론트엔드 프로젝트에서는 백엔드 API 통신을 위해 **Axio
 - 모든 HTTP 요청을 `Axios`로 통일함으로써 **코드 일관성** 유지
 - RESTful API 설계에 맞춘 `GET`, `POST`, `PUT`, `DELETE` 요청을 명확하게 작성 가능
 
-##  4) 응답 데이터 구조 일관화
+##  2) 응답 데이터 구조 일관화
 - Axios는 `response.data`, `response.status` 등 명확한 구조 제공
 - 기본적으로 JSON 응답 파싱 처리 → `fetch` 대비 파싱 로직 필요 없음
 
-##  5) 폼 전송 및 파일 업로드에 유리🗂️
+##  3) 폼 전송 및 파일 업로드에 유리🗂️
 - `multipart/form-data` 요청을 `FormData`와 함께 간단히 처리 가능
 - 이미지, 사업자등록증, 첨부파일 등의 업로드 기능과 궁합이 좋음
 
@@ -22,7 +22,7 @@ formData.append('image', file);
 await axios.post('/api/upload', formData);
 ```
 
-##  6) Vue 생태계와의 높은 호환성🤝
+##  4) Vue 생태계와의 높은 호환성🤝
 - Vue, Nuxt 등과 함께 자주 사용되며, **관련 예제/문서/StackOverflow 자료가 풍부**
 - 전역 플러그인 또는 Composition API와 함께 쉽게 통합 가능
 
