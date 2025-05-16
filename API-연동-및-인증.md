@@ -8,7 +8,7 @@ IMHR 프론트엔드 프로젝트에서는 백엔드 API 통신을 위해 **Axio
 - 모든 HTTP 요청을 `Axios`로 통일함으로써 **코드 일관성** 유지
 - RESTful API 설계에 맞춘 `GET`, `POST`, `PUT`, `DELETE` 요청을 명확하게 작성 가능
 
-##  4) 응답 데이터 구조 일관화✅
+##  4) 응답 데이터 구조 일관화
 - Axios는 `response.data`, `response.status` 등 명확한 구조 제공
 - 기본적으로 JSON 응답 파싱 처리 → `fetch` 대비 파싱 로직 필요 없음
 
