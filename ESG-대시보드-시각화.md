@@ -1,14 +1,14 @@
 # 📊 ESG 대시보드 시각화 구조
 
-## 🌏 ESG 시각화: Grafana 연동 방식 및 설정
+##  ESG 시각화: Grafana 연동 방식 및 설정
 
 IMHR 프로젝트에서는 기업별 ESG 점수 및 활동 데이터를 시각화하기 위해 **Grafana**를 도입했습니다. 프론트엔드에서는 `iframe`을 통해 Grafana 패널을 삽입하고, 동적 필터링을 위해 URL 파라미터를 활용합니다.
 
 ---
 
-## 1. 🧮 Grafana 연동 방식
+## 1.  Grafana 연동 방식
 
-### 🌧️ 기본 구성
+###  기본 구성
 - Vue 페이지 내 `iframe` 태그를 사용하여 Grafana 패널을 임베딩
 - `d-solo` 모드를 활용하여 개별 패널만 출력 가능
 - `var-year`, `var-company_idx` 등 필터 파라미터를 URL에 동적으로 삽입
@@ -29,7 +29,7 @@ IMHR 프로젝트에서는 기업별 ESG 점수 및 활동 데이터를 시각�
 
 Grafana의 설정 파일 (`grafana.ini`)을 수정하여 외부 임베딩과 인증 정책을 완화해야 합니다. 기본적으로 HTTPS 환경에서 iframe 삽입은 보안 정책에 의해 차단될 수 있기 때문에 아래 설정이 필요합니다.
 
-### 🌧️ 필수 설정 항목
+###  필수 설정 항목
 
 ```ini
 [auth.anonymous]
@@ -50,7 +50,7 @@ domain = your-grafana.com
 
 ---
 
-## 3. 🎯 iframe 필터 파라미터 예시
+## 3.  iframe 필터 파라미터 예시
 
 | 파라미터명 | 설명 |
 |------------|------|
@@ -89,7 +89,7 @@ https://your-grafana.com/d-solo/uuid/dashboard
 Grafana는 ESG 시각화에 최적화된 도구로, Vue 프로젝트에서 iframe 방식으로 유연하게 연동할 수 있습니다.  
 `grafana.ini` 설정을 적절히 조정하면 **권한 있는 사용자에게만 안전하게 데이터 시각화를 제공**할 수 있습니다.
 
-## 2.👀 시각화 항목 예시
+## 2. 시각화 항목 예시
 - 연도별 ESG 점수 추이
 - 파트너사 ESG 점수 Top 3
 - 활동 참여율 변화
